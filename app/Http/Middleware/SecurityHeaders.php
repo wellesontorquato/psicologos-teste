@@ -21,7 +21,7 @@ class SecurityHeaders
 
         // Política de segurança de conteúdo (CSP)
         $csp = "default-src 'self' https:; ".
-               "img-src 'self' data: https: usc1.contabostorage.com www.facebook.com; ".
+               "img-src 'self' data: https: www.facebook.com; ".
                "script-src 'self' 'unsafe-inline' 'unsafe-eval' https: cdn.jsdelivr.net cdnjs.cloudflare.com www.gstatic.com www.google.com connect.facebook.net www.facebook.com; ".
                "style-src 'self' 'unsafe-inline' https: cdn.jsdelivr.net cdnjs.cloudflare.com fonts.googleapis.com; ".
                "font-src 'self' data: https: fonts.gstatic.com cdnjs.cloudflare.com cdn.jsdelivr.net; ".

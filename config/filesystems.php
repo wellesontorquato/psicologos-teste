@@ -44,17 +44,16 @@ return [
             'report' => false,
         ],
 
-
         's3' => [
             'driver' => 's3',
             'key' => env('AWS_ACCESS_KEY_ID'),
             'secret' => env('AWS_SECRET_ACCESS_KEY'),
-            'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
-            'bucket' => env('AWS_BUCKET', 'psigestor-files'),
+            'region' => env('AWS_DEFAULT_REGION', 'auto'),
+            'bucket' => env('AWS_BUCKET', 'psigestor-prod'),
             'url' => null,
-            'endpoint' => env('AWS_ENDPOINT', 'https://usc1.contabostorage.com'),
-            'use_path_style_endpoint' => true,
-            'visibility' => env('AWS_VISIBILITY', 'public'),
+            'endpoint' => env('AWS_ENDPOINT'),
+            'use_path_style_endpoint' => env('AWS_USE_PATH_STYLE_ENDPOINT', true),
+            'visibility' => env('AWS_VISIBILITY', 'private'),
             'throw' => true,
             'root' => env('AWS_ROOT', null),
         ],
@@ -74,6 +73,5 @@ return [
     'links' => [
         public_path('storage') => base_path('data/public'),
     ],
-
 
 ];
